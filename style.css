@@ -1,0 +1,126 @@
+body {
+  background-color: #f1f1f1;        
+  font-family: "Roboto", sans-serif;
+  color: #333333;                   
+  font-size: 18px;
+  line-height: 1.6;                 
+  text-align: center;
+  margin: 0;
+  padding: 40px 0;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", serif;
+  color: #2c3e50;
+  letter-spacing: 1px;
+}
+
+h1 { font-size: 32px; margin-bottom: 20px; }
+h2 { font-size: 24px; }
+
+/* --- Mise en page --- */
+.container {
+  width: 700px;
+  margin: 0 auto;   
+}
+
+.card {
+  background: white;                         
+  padding: 40px;                             
+  margin-bottom: 25px;                       
+  border-radius: 8px;                        
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);    
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease; 
+} /* Ajout de l'accolade fermante manquante ici */
+
+.card:hover {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+}
+
+#profile-header {
+  border-top: 5px solid #3498db;
+}
+
+/* --- Styles Image --- */
+.img-circle {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* Garde la photo bien proportionnée */
+  border-radius: 50%;
+}
+
+.img-bordered {
+  border: 3px solid white;
+  outline: 1px solid rgba(0,0,0,0.1);
+}
+
+/* --- Liens et Boutons --- */
+a {
+  color: #3498db;                   
+  text-decoration: none;
+  transition: 0.3s;      
+}
+
+a:hover {
+  color: #2c3e50;                   
+}
+
+.btn-blue {
+  background-color: #3498db;
+  color: white;
+  padding: 15px 30px; 
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #2980b9;
+  color: white; 
+} /* Ajout de l'accolade fermante manquante ici */
+
+/* --- Liste Sociale --- */
+.list-inline {
+  list-style: none; 
+  padding-left: 0;  
+  margin-top: 20px;
+}
+
+.list-inline li {
+  display: inline; 
+  padding: 0 15px;
+}
+
+.list-inline i {
+  font-size: 30px;
+  color: #bdc3c7;
+  transition: color 0.3s ease;
+}
+
+.list-inline i:hover {
+  color: #3498db;
+}
+
+/* --- Responsive (Adaptation mobile) --- */
+@media (max-width: 760px) {
+  .container {
+    width: 550px;
+  }
+}
+
+@media (max-width: 580px) {
+  .container {
+    width: 90%;
+  }
+
+  .card {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
